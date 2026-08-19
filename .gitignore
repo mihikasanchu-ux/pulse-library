@@ -1,0 +1,23 @@
+# CMake build output
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+install_manifest.txt
+
+# Qt generated files
+*.moc
+*.qmlc
+
+# Local application data
+*.db
+*.db-shm
+*.db-wal
+
+# IDE settings
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
